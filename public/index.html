@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat con TailwindCSS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Ajustes personalizados */
+    .chat-box {
+      max-height: 400px;
+      overflow-y: auto;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 h-screen flex justify-center items-center">
+
+  <div class="bg-white rounded-lg shadow-lg w-full max-w-md">
+    <!-- Encabezado del chat -->
+    <div class="bg-blue-500 text-white p-4 rounded-t-lg">
+      <h2 class="text-xl font-semibold">Chat en vivo</h2>
+    </div>
+
+    <!-- Contenedor de mensajes -->
+    <div class="chat-box p-4 space-y-4">
+      <div class="flex items-start">
+        <div class="bg-gray-300 p-2 rounded-lg max-w-xs">
+          <p>¡Hola! ¿Cómo estás?</p>
+        </div>
+      </div>
+      <div class="flex items-start justify-end">
+        <div class="bg-blue-500 text-white p-2 rounded-lg max-w-xs">
+          <p>¡Bien! ¿Y tú?</p>
+        </div>
+      </div>
+      <!-- Agregar más mensajes aquí -->
+    </div>
+
+    <!-- Entrada de mensaje -->
+    <div class="bg-gray-200 p-4 rounded-b-lg flex items-center">
+      <input type="text" class="w-full p-2 rounded-lg text-gray-700 focus:outline-none" placeholder="Escribe un mensaje..." />
+      <button class="ml-2 bg-blue-500 text-white p-2 rounded-lg">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6l16 6-16 6V6z"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+</body>
+</html>
