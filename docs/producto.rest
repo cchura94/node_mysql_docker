@@ -2,3 +2,14 @@ GET http://127.0.0.1:3000/api/producto
 
 ### Guardar
 POST http://127.0.0.1:3000/api/producto
+Content-Type: application/json
+
+{
+    "nombre": "MONITOR",
+    "precio": 1299.99,
+    "stock": 8,
+    "imagen": "https://tecnopan.com.gt/wp-content/uploads/2024/07/mesa-de-madera-color-cafe-claro-con-patas-de-madera.jpg"
+}
+
+### Mostrar
+GET http://127.0.0.1:3000/api/producto/4
